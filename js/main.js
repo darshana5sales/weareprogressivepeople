@@ -214,7 +214,7 @@
       });
     });
 
-    // Deep link: blog.html#executive-search opens pre-filtered
+    // Deep link: blog#executive-search opens pre-filtered
     var initial = (window.location.hash || '').replace('#', '');
     if (initial) apply(initial, false);
 

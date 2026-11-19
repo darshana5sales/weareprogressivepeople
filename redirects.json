@@ -1,0 +1,10 @@
+{
+  "_about": "Permanent (301) redirects for renamed pages, read by ../wix-site/sync-site.mjs. Keys and values are paths without .html. Any /<page>.html address also 301s to /<page> automatically, so only renames go here.",
+  "/service-programmatic": "/programmatic-advertising-jobs-london",
+  "/service-media-tech": "/media-tech-headhunters-london",
+  "/service-martech": "/martech-recruitment-specialist",
+  "/service-digital-media": "/digital-media-recruitment-uk",
+  "/service-adtech-recruitment": "/adtech-recruitment-agency-uk",
+  "/service-executive-search": "/executive-search-adtech-london",
+  "/service-tech-recruitment": "/tech-recruitment-agencies-uk"
+}

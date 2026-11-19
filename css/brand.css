@@ -50,11 +50,13 @@
 .dual-cta__link,
 .breadcrumb a,
 .team-card__contact a,
-.post-article a {
+.post-article a,
+.long-content__article p a {
   color: var(--color-pink);
 }
 
-.post-article a {
+.post-article a,
+.long-content__article p a {
   text-decoration: underline;
 }
 
