@@ -3,6 +3,34 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Tag Manager, with Google Consent Mode v2: analytics and marketing stay off until
+       the visitor accepts in the cookie banner (js/consent.js). Tags load on the live domain only. -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+      analytics_storage: 'denied', functionality_storage: 'granted', security_storage: 'granted'
+    });
+    gtag('set', 'ads_data_redaction', true);
+    (function () {
+      try {
+        var c = JSON.parse(localStorage.getItem('pp-consent'));
+        if (c && c.v === 1 && Date.now() - c.t < 31536e6) {
+          var a = c.analytics ? 'granted' : 'denied', m = c.marketing ? 'granted' : 'denied';
+          gtag('consent', 'update', { analytics_storage: a, ad_storage: m, ad_user_data: m, ad_personalization: m });
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <script>if (/(^|\.)weareprogressivepeople\.com$/.test(location.hostname)) (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-NNWSW5CH');</script>
+  <!-- End Google Tag Manager -->
+
   <title>MarTech Recruitment Specialist | Progressive People</title>
   <meta name="description" content="Find a MarTech recruitment specialist for marketing technology and data hiring. Progressive People supports recruitment across CRM, automation and analytics roles." />
   <meta name="keywords" content="MarTech Recruitment Specialist, MarTech recruitment, MarTech executive search, CDP recruitment, marketing technology recruitment, MarTech leadership hiring" />
@@ -74,6 +102,10 @@
   </script>
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NNWSW5CH"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 
 <header class="site-header">
   <div class="container site-header__inner">
@@ -374,6 +406,7 @@
       <div class="footer-bottom__legal">
         <a href="privacy-policy">Privacy Policy</a>
         <a href="cookie-policy">Cookie Policy</a>
+        <button type="button" class="footer-bottom__link" data-cookie-settings>Cookie settings</button>
       </div>
       <div class="footer-socials">
         <a href="https://www.linkedin.com/company/progressive-people-ltd/" target="_blank" rel="noopener noreferrer" aria-label="Progressive People on LinkedIn">
@@ -384,6 +417,7 @@
   </div>
 </footer>
 
+<script src="js/consent.js"></script>
 <script src="js/main.js"></script>
 <script type="module" src="js/wix-forms.js"></script>
 </body>

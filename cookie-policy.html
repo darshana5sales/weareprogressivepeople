@@ -3,6 +3,34 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Tag Manager, with Google Consent Mode v2: analytics and marketing stay off until
+       the visitor accepts in the cookie banner (js/consent.js). Tags load on the live domain only. -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('consent', 'default', {
+      ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied',
+      analytics_storage: 'denied', functionality_storage: 'granted', security_storage: 'granted'
+    });
+    gtag('set', 'ads_data_redaction', true);
+    (function () {
+      try {
+        var c = JSON.parse(localStorage.getItem('pp-consent'));
+        if (c && c.v === 1 && Date.now() - c.t < 31536e6) {
+          var a = c.analytics ? 'granted' : 'denied', m = c.marketing ? 'granted' : 'denied';
+          gtag('consent', 'update', { analytics_storage: a, ad_storage: m, ad_user_data: m, ad_personalization: m });
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <script>if (/(^|\.)weareprogressivepeople\.com$/.test(location.hostname)) (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-NNWSW5CH');</script>
+  <!-- End Google Tag Manager -->
+
   <title>Cookie Policy | Progressive People</title>
   <meta name="description" content="What cookies and similar technologies this website uses, what they do, how long they last, and how to control them under UK PECR and the UK GDPR." />
   <meta name="robots" content="index, follow" />
@@ -40,6 +68,10 @@
   <link rel="stylesheet" href="css/brand.css" />
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NNWSW5CH"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 
 <header class="site-header">
   <div class="container site-header__inner">
@@ -90,8 +122,8 @@
       <span class="article-card__tag post-hero__tag">Legal</span>
       <h1 class="post-hero__title">Cookie Policy.</h1>
       <div class="post-hero__meta">
-        <span>Last updated <strong>12 November 2026</strong></span>
-        <span>Version <strong>1.2</strong></span>
+        <span>Last updated <strong>25 November 2026</strong></span>
+        <span>Version <strong>1.3</strong></span>
       </div>
     </div>
   </div>
@@ -102,7 +134,7 @@
     <div class="legal-body">
 
       <div class="legal-meta reveal">
-        <p><strong>This policy describes the site as currently built.</strong> At the time of writing, weareprogressivepeople.com sets no analytics, advertising or tracking cookies of its own. If analytics, a chat widget, an embedded video or a marketing pixel is added later, this page must be updated <em>and</em> a consent banner added &mdash; under PECR those cookies may only be set after the visitor has actively consented.</p>
+        <p><strong>This policy describes the site as currently built.</strong> We use Google Analytics, loaded through Google Tag Manager, to understand how the site is used &mdash; but only if you accept analytics cookies in our cookie banner. Nothing is set for analytics or marketing until you do, and you can change your mind at any time with <button type="button" class="legal-inline-button" data-cookie-settings>Cookie settings</button>, also at the bottom of every page.</p>
       </div>
 
       <article class="post-article reveal">
@@ -126,7 +158,7 @@
 
         <h2 id="what-we-use">3. What this website currently uses</h2>
         <p>
-          This is a deliberately lightweight site. It does not run an analytics package, an advertising pixel, a chat widget or a social media tracker, and it does not set any cookie for marketing or measurement purposes.
+          This is a deliberately lightweight site. Apart from the essential items our host needs, the only cookies it sets are Google Analytics cookies, and only if you accept them. It does not run an advertising pixel, a chat widget or a social media tracker.
         </p>
 
         <div class="legal-table-wrap">
@@ -138,22 +170,22 @@
               <tr>
                 <td><strong>Strictly necessary</strong></td>
                 <td>Yes</td>
-                <td>A small number of essential items set by our website host, Wix, so pages are delivered securely and our forms work. They are listed in full below. Because they are strictly necessary, they do not need your consent.</td>
+                <td>A small number of essential items set by our website host, Wix, so pages are delivered securely and our forms work, plus a record of your cookie choice. They are listed in full below. Because they are strictly necessary, they do not need your consent.</td>
               </tr>
               <tr>
                 <td><strong>Functional / preference</strong></td>
                 <td>No</td>
-                <td>We do not currently store preferences between visits.</td>
+                <td>We do not store preferences between visits, other than your cookie choice.</td>
               </tr>
               <tr>
                 <td><strong>Analytics / performance</strong></td>
-                <td>No</td>
-                <td>No analytics cookies are set. If analytics is introduced, it will be listed here and will only run after consent.</td>
+                <td>Only if you accept</td>
+                <td>Google Analytics tells us which pages are visited, how people find the site, what device and browser they use and roughly where they are (country or city), so we can improve it. Listed in full below.</td>
               </tr>
               <tr>
                 <td><strong>Advertising / targeting</strong></td>
                 <td>No</td>
-                <td>We do not advertise from this site and set no advertising or retargeting cookies.</td>
+                <td>We do not run advertising or retargeting tags on this site. If we add any, they will be listed here first and will only run if you switch on <em>Marketing</em> in Cookie settings.</td>
               </tr>
             </tbody>
           </table>
@@ -184,16 +216,51 @@
                 <td>Holds an anonymous visitor token so our contact, CV and newsletter forms can load and send what you submit. It does not contain your name or email address.</td>
                 <td>Stays in your browser until you clear your site data</td>
               </tr>
+              <tr>
+                <td><strong>pp-consent</strong></td>
+                <td>Local storage, set by this site</td>
+                <td>Remembers whether you accepted or rejected analytics and marketing cookies, so we don&rsquo;t ask on every page.</td>
+                <td>12 months, then we ask again</td>
+              </tr>
             </tbody>
           </table>
         </div>
         <p>None of these is used for analytics or advertising, and none tracks you across other websites.</p>
 
+        <p>The analytics cookies, set only if you accept analytics:</p>
+        <div class="legal-table-wrap">
+          <table class="legal-table">
+            <thead>
+              <tr><th>Name</th><th>Type</th><th>Purpose</th><th>How long it lasts</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>_ga</strong></td>
+                <td>Cookie, set by Google Analytics</td>
+                <td>Holds a random ID so Google Analytics can tell one visitor from another and count return visits. It does not contain your name or email address.</td>
+                <td>2 years</td>
+              </tr>
+              <tr>
+                <td><strong>_ga_HS7NKQP9ED</strong></td>
+                <td>Cookie, set by Google Analytics</td>
+                <td>Keeps track of your current visit, so the pages you view are counted as one session.</td>
+                <td>2 years</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          <strong>How this works.</strong> Google Analytics is loaded through Google Tag Manager, a Google tool that manages the measurement code on our pages; Tag Manager itself sets no cookies. Our pages tell Google&rsquo;s tags whether you have agreed to analytics and marketing cookies (Google calls this <em>Consent Mode</em>). Until you accept, Google&rsquo;s tags neither set nor read cookies. They may still send Google basic signals without cookies &mdash; for example that a page was viewed, with your browser type and the IP address your request comes from &mdash; which Google uses to estimate, in aggregate, the visits it cannot measure. These signals carry no ID that links one visit to another. If you accept, Google Analytics also sets the cookies above. Google Analytics does not log or store IP addresses.
+        </p>
+
         <h2 id="third-party">4. Third-party content and requests</h2>
         <p>
-          Three things on this site involve a request to another organisation. The first two set no cookies. The third, our booking calendar, only loads if you ask for it.
+          Four things on this site involve a request to another organisation. Google Analytics sets cookies only if you accept them, Google Fonts and LinkedIn set none, and our booking calendar only loads if you ask for it.
         </p>
         <ul>
+          <li>
+            <strong>Google Tag Manager and Google Analytics.</strong> Tag Manager is loaded from <em>googletagmanager.com</em> on every page and sets no cookies. It loads Google Analytics, which works as described in section 3. Either way, Google receives your IP address and browser details in order to deliver the code. Google may process this data in the United States, under the UK&ndash;US data bridge. See Google&rsquo;s <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">privacy policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">how Google uses information from sites that use its services</a>.
+          </li>
           <li>
             <strong>Google Fonts.</strong> Our typefaces are served from <em>fonts.googleapis.com</em> and <em>fonts.gstatic.com</em>. Loading a font does not set a cookie, but it does mean your IP address and browser details are visible to Google in order to deliver the file. Google&rsquo;s handling of that data is covered by its own privacy notice.
           </li>
@@ -217,7 +284,16 @@
 
         <h2 id="managing">7. How to control cookies</h2>
         <p>
-          You can block or delete cookies through your browser at any time. Because we set none for tracking, you can browse the site normally with cookies blocked. Blocking all cookies and site data may stop our forms from sending, and blocking third-party cookies may stop the Calendly booking calendar from loading. In either case, email us and we will help directly. The relevant settings are here:
+          <strong>On this site.</strong> You can change or withdraw your choice at any time with <em>Cookie settings</em> at the bottom of every page, or here:
+        </p>
+        <p>
+          <button type="button" class="btn btn--outline-dark" data-cookie-settings>Change cookie settings</button>
+        </p>
+        <p>
+          Withdrawing consent stops analytics straight away and deletes the Google Analytics cookies from this site. Rejecting analytics cookies does not affect how the site works.
+        </p>
+        <p>
+          <strong>In your browser.</strong> You can also block or delete cookies through your browser at any time, and you can browse the site normally with cookies blocked. Blocking all cookies and site data may stop our forms from sending, and blocking third-party cookies may stop the Calendly booking calendar from loading. In either case, email us and we will help directly. Google also offers a <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">browser add-on that opts you out of Google Analytics</a> on every site. The relevant browser settings are here:
         </p>
         <ul>
           <li><a href="https://support.google.com/chrome/answer/95647" target="_blank" rel="noopener noreferrer">Google Chrome</a></li>
@@ -231,7 +307,7 @@
 
         <h2 id="changes">8. Changes to this policy</h2>
         <p>
-          If we add analytics, embedded media or any other technology that sets a non-essential cookie, we will update this page and introduce a consent mechanism before it runs. The version number and date at the top of this page show when it was last revised.
+          If we add any other technology that sets a non-essential cookie &mdash; for example an advertising tag or embedded media &mdash; we will update this page first, and it will only run with your consent. The version number and date at the top of this page show when it was last revised.
         </p>
 
         <h2 id="contact">9. Contact us</h2>
@@ -321,6 +397,7 @@
       <div class="footer-bottom__legal">
         <a href="privacy-policy">Privacy Policy</a>
         <a href="cookie-policy">Cookie Policy</a>
+        <button type="button" class="footer-bottom__link" data-cookie-settings>Cookie settings</button>
       </div>
       <div class="footer-socials">
         <a href="https://www.linkedin.com/company/progressive-people-ltd/" target="_blank" rel="noopener noreferrer" aria-label="Progressive People on LinkedIn">
@@ -331,6 +408,7 @@
   </div>
 </footer>
 
+<script src="js/consent.js"></script>
 <script src="js/main.js"></script>
 <script type="module" src="js/wix-forms.js"></script>
 </body>
