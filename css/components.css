@@ -902,6 +902,12 @@
   line-height: var(--lh-snug);
 }
 
+/* The "Continue reading" cards carry card--dark, whose white text otherwise lands on the
+   article card's white background and hides the titles. */
+.article-card.card--dark {
+  color: var(--color-text);
+}
+
 .article-card__excerpt {
   color: var(--color-muted-on-light);
   font-size: var(--fs-body);

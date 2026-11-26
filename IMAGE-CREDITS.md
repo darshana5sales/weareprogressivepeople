@@ -5,6 +5,9 @@ They were found through [Openverse](https://openverse.org) and are stored in `as
 
 | Article | Photo | Source page | Licence |
 |---|---|---|---|
+| `ai-agents-changing-digital-publishing.html` | A glowing illustration of a human brain on a dark background | [stocksnap](https://stocksnap.io/photo/idea-brain-5NLKT00MVB) | CC0 1.0 |
+| `brand-safety-trusted-news-publishers.html` | A person in a suit reading the business pages of a newspaper | [stocksnap](https://stocksnap.io/photo/business-newspaper-3H21KUXVT4) | CC0 1.0 |
+| `changing-business-model-traditional-tv-broadcasters.html` | Cameras and lighting rigs in a television studio (Tom Luigi Wunderer) | [wikimedia](https://commons.wikimedia.org/w/index.php?curid=144138349) | CC0 1.0 |
 | `insight-advanced-tv-talent-2026.html` | A modern living room with a wall-mounted television | [stocksnap](https://stocksnap.io/photo/interior-living-6SMA09U7Y8) | CC0 1.0 |
 | `insight-boutique-vs-global-headhunters.html` | Two people shaking hands across a desk | [stocksnap](https://stocksnap.io/photo/work-business-J5LXKNDREC) | CC0 1.0 |
 | `insight-choosing-an-executive-search-firm.html` | A hand moving a chess piece on a chessboard | [stocksnap](https://stocksnap.io/photo/man-playing-DWOHZLHHIP) | CC0 1.0 |
@@ -15,5 +18,6 @@ They were found through [Openverse](https://openverse.org) and are stored in `as
 | `insight-international-leadership-market.html` | The City of London skyline | [wordpress](https://wordpress.org/photos/photo/36661c052d/) | CC0 1.0 |
 | `insight-local-vs-international-headhunters.html` | Close-up of a globe | [stocksnap](https://stocksnap.io/photo/globe-global-RQYLV9LI6P) | CC0 1.0 |
 | `insight-retained-vs-contingent-search.html` | A person at a desk with a signed document | [stocksnap](https://stocksnap.io/photo/work-papers-FL8F0JKTMA) | CC0 1.0 |
+| `review-sales-bonus-plans-before-hiring.html` | Stacks of coins on a dark wooden desk | [stocksnap](https://stocksnap.io/photo/coins-money-K21A2RMCI8) | CC0 1.0 |
 
 The share images in `assets/img/og/` and the logo/favicons in `assets/icons/` were made for the site from the Progressive People brand.
