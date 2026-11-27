@@ -789,3 +789,38 @@
   width: 24px;
   height: 24px;
 }
+
+/* ============================================================
+   INSIGHTS â€” author photo + LinkedIn beside the author's name
+   ============================================================ */
+.author-inline {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.author-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 50% 25%;
+  border: 1px solid var(--color-gold);
+  flex-shrink: 0;
+}
+.article-card__meta { align-items: center; flex-wrap: wrap; }
+.article-card__meta .author-avatar { width: 22px; height: 22px; }
+.author-linkedin {
+  display: inline-flex;
+  align-items: center;
+  color: inherit;
+  line-height: 0;
+  transition: color .2s ease;
+}
+.author-linkedin svg { width: 14px; height: 14px; }
+.author-card__name .author-linkedin svg { width: 18px; height: 18px; }
+.author-linkedin:hover,
+.author-linkedin:focus-visible { color: var(--color-gold); }
+img.author-card__avatar {
+  object-fit: cover;
+  object-position: 50% 25%;
+}

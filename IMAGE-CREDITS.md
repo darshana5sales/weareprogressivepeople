@@ -5,7 +5,7 @@ They were found through [Openverse](https://openverse.org) and are stored in `as
 
 | Article | Photo | Source page | Licence |
 |---|---|---|---|
-| `ai-agents-changing-digital-publishing.html` | A glowing illustration of a human brain on a dark background | [stocksnap](https://stocksnap.io/photo/idea-brain-5NLKT00MVB) | CC0 1.0 |
+| `ai-agents-changing-digital-publishing.html` | A white humanoid AI robot holding a tablet screen (Alex Knight) | [stocksnap](https://stocksnap.io/photo/robot-technology-WUBMLJRYEK) | CC0 1.0 |
 | `brand-safety-trusted-news-publishers.html` | A person in a suit reading the business pages of a newspaper | [stocksnap](https://stocksnap.io/photo/business-newspaper-3H21KUXVT4) | CC0 1.0 |
 | `changing-business-model-traditional-tv-broadcasters.html` | Cameras and lighting rigs in a television studio (Tom Luigi Wunderer) | [wikimedia](https://commons.wikimedia.org/w/index.php?curid=144138349) | CC0 1.0 |
 | `insight-advanced-tv-talent-2026.html` | A modern living room with a wall-mounted television | [stocksnap](https://stocksnap.io/photo/interior-living-6SMA09U7Y8) | CC0 1.0 |
