@@ -1,0 +1,4 @@
+{
+  "_about": "Custom addresses for pages, read by ../wix-site/sync-site.mjs. Key: the page's file name without .html. Value: its address. Pages not listed here keep /<file name>. Add the old address to redirects.json so it 301s to the new one.",
+  "insight-boutique-vs-global-headhunters": "/insight/boutique-vs-global-headhunters"
+}
