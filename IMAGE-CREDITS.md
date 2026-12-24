@@ -19,5 +19,8 @@ They were found through [Openverse](https://openverse.org) and are stored in `as
 | `insight-local-vs-international-headhunters.html` | Close-up of a globe | [stocksnap](https://stocksnap.io/photo/globe-global-RQYLV9LI6P) | CC0 1.0 |
 | `insight-retained-vs-contingent-search.html` | A person at a desk with a signed document | [stocksnap](https://stocksnap.io/photo/work-papers-FL8F0JKTMA) | CC0 1.0 |
 | `review-sales-bonus-plans-before-hiring.html` | Stacks of coins on a dark wooden desk | [stocksnap](https://stocksnap.io/photo/coins-money-K21A2RMCI8) | CC0 1.0 |
+| `alphabet-search-growth-publisher-revenue.html` | A hand holding a smartphone with a search bar on screen (Expect Best) | [stocksnap](https://stocksnap.io/photo/mobile-phone-QZ5V5ZZ8UI) | CC0 1.0 |
+| `commercial-strategies-challenging-advertising-market.html` | A businessman reviewing revenue charts on a tablet (Olu Eletu) | [stocksnap](https://stocksnap.io/photo/boardroom-business-KCIU8RWM09) | CC0 1.0 |
+| `professional-reputation-before-job-search.html` | A smiling senior professional with arms folded in a modern office (Direct Media) | [stocksnap](https://stocksnap.io/photo/senior-business-UTEZRDTKPP) | CC0 1.0 |
 
 The share images in `assets/img/og/` and the logo/favicons in `assets/icons/` were made for the site from the Progressive People brand.
