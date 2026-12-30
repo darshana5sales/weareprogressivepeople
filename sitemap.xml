@@ -170,4 +170,19 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://www.weareprogressivepeople.com/insight/uk-streaming-platforms-ofcom-regulation</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.weareprogressivepeople.com/insight/walmart-vizio-retail-media-streaming-data</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.weareprogressivepeople.com/insight/perception-recruitment-confidential-headhunting</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>
