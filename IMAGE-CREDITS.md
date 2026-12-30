@@ -22,8 +22,8 @@ They were found through [Openverse](https://openverse.org) and are stored in `as
 | `alphabet-search-growth-publisher-revenue.html` | Hands typing on a laptop showing the Google search page (Wilfred Iven) | [stocksnap](https://stocksnap.io/photo/google-seo-IVY2VG1MAD) | CC0 1.0 |
 | `commercial-strategies-challenging-advertising-market.html` | A businessman reviewing revenue charts on a tablet (Olu Eletu) | [stocksnap](https://stocksnap.io/photo/boardroom-business-KCIU8RWM09) | CC0 1.0 |
 | `professional-reputation-before-job-search.html` | A smiling senior professional with arms folded in a modern office (Direct Media) | [stocksnap](https://stocksnap.io/photo/senior-business-UTEZRDTKPP) | CC0 1.0 |
-| `uk-streaming-platforms-ofcom-regulation.html` | A close-up of a streaming device remote control (50Fish) | [stocksnap](https://stocksnap.io/photo/remote-control-XXNJAOGTCN) | CC0 1.0 |
-| `walmart-vizio-retail-media-streaming-data.html` | An empty shopping trolley standing in a car park (Kai Oberhäuser) | [stocksnap](https://stocksnap.io/photo/cart-grocery-32RV6Z2P9L) | CC0 1.0 |
+| `uk-streaming-platforms-ofcom-regulation.html` | A person relaxing with popcorn and a TV remote while watching a show (JESHOOTS.com) | [stocksnap](https://stocksnap.io/photo/woman-eating-PUIGGSEQJD) | CC0 1.0 |
+| `walmart-vizio-retail-media-streaming-data.html` | Bananas on display in a supermarket with a shopper and trolley behind (Ryan McGuire) | [stocksnap](https://stocksnap.io/photo/bananas-fruits-D0C5D92CD9) | CC0 1.0 |
 | `perception-recruitment-confidential-headhunting.html` | Two professionals shaking hands across a desk (Kristin Hardwick) | [stocksnap](https://stocksnap.io/photo/work-business-J5LXKNDREC) | CC0 1.0 |
 
 The share images in `assets/img/og/` and the logo/favicons in `assets/icons/` were made for the site from the Progressive People brand.
